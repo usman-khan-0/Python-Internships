@@ -1,0 +1,5 @@
+Hello team,
+
+Please contact john.doe@example.com or support@company.org.
+For sales, email: sales123@shop.net
+Duplicate: john.doe@example.com

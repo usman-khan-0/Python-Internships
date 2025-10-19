@@ -1,0 +1,6 @@
+Stock Portfolio Summary
+=======================
+AAPL: 10 shares × $180 = $1800
+TSLA: 25 shares × $250 = $6250
+
+Total Investment Value: $8050

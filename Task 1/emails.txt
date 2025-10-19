@@ -1,0 +1,3 @@
+john.doe@example.com
+sales123@shop.net
+support@company.org
